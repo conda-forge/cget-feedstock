@@ -1,13 +1,13 @@
 {% set name = "cget" %}
-{% set version = "0.1.9" %}
+{% set version = "0.3.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2a7913b601bec615208585eda7e69998a43cc17080d36c2ff2ce8742c9794bf6
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 493a66bcf9c4dc941b0a5b93a7257fcc0a30abc87fd68e65972da4cdd81bef37
 
 build:
   noarch: python
